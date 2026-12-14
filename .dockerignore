@@ -1,0 +1,9 @@
+# Keep local and secret files out of the build context and the image
+.git
+.env
+.env.*
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.log
